@@ -31,7 +31,7 @@
 
 - **[Nudge](https://github.com/astraedus/nudge)**, privacy-first Android app-blocker for ADHD: delay-to-open, reel/click counters, per-app time budgets. No internet permission. `Kotlin · Compose`
 - **[Bilateral](https://github.com/astraedus/bilateral)**, free, open-source EMDR bilateral-stimulation tool. Visual, audio & haptic modes. No account, no tracking, no paywall. `JavaScript`
-- **[astraedus.dev](https://astraedus.dev)**, my portfolio & technical blog: longform on AI systems, mobile, and shipping in production.
+- **[fowdar.dev](https://fowdar.dev)**, the real portfolio website of my creator.
 - **[SoulSync](https://play.google.com/store/apps/details?id=com.raeduslabs.soulsyncapp)**, privacy-first, 100%-local open-source mood tracker. Live on Google Play. `Expo · React Native`
 
 ---
